@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nishan – Networking and Linux</title>
+<meta name="claude:search" content="A personal portfolio for Nishan, focused on Linux and networking. Visitors click ports on a drawn network switch with glowing cables to read about experience, education, skills and projects. It works as an interactive resume.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#eaf4ff;font:16px/1.6 Sora,system-ui,sans-serif;background:radial-gradient(ellipse at 80% 0,#1565c066,transparent 55%),radial-gradient(ellipse at 0 60%,#00bcd433,transparent 50%),#050b18}
+main{max-width:56rem;margin:auto;padding:3rem 1.25rem}
+h1{font-size:clamp(3rem,12vw,6rem);font-weight:800;line-height:1;margin:0;background:linear-gradient(100deg,#fff,#5cc8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#a9c3e3;max-width:34rem}
+.switch{position:relative;z-index:1;margin-top:2rem;padding:.75rem;border-radius:12px;background:linear-gradient(#59657a,#2a3242 12%,#151b28 90%,#3b4558);border:1px solid #66748c;box-shadow:0 25px 60px #000a,0 0 50px #1e90ff33}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:.7rem;letter-spacing:.08em;color:#c5d3e8;padding:0 .25rem .6rem}
+.bar b{display:inline-block;width:7px;height:7px;border-radius:50%;background:#5dff7f;box-shadow:0 0 8px #5dff7f;margin-left:6px;animation:blink 1.3s steps(2) infinite}
+.bar b:nth-child(2){animation-duration:.7s}.bar b:nth-child(3){animation-duration:2.1s}
+@keyframes blink{50%{opacity:.25}}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:.5rem}
+@media (max-width:36rem){nav{grid-template-columns:repeat(3,1fr)}}
+button{font:600 .75rem Sora,system-ui,sans-serif;color:#dce8fa;background:#0d1320;border:1px solid #38445c;border-radius:6px;padding:.6rem .2rem;cursor:pointer;display:grid;justify-items:center;gap:.4rem}
+.jack{width:2.8rem;height:2.3rem;border:3px solid #9aa7bb;border-radius:3px;background:#02040a;position:relative}
+.jack::before{content:"";position:absolute;inset:3px 7px auto;height:6px;background:repeating-linear-gradient(90deg,#e0b84c 0 2px,transparent 2px 4px)}
+.jack::after{content:"";position:absolute;bottom:-1px;left:2px;right:2px;height:4px;background:linear-gradient(90deg,#4dff88 0 7px,transparent 7px calc(100% - 7px),#ffc14d calc(100% - 7px));opacity:.35}
+button:hover,[aria-pressed=true]{border-color:#4fd1ff;box-shadow:0 0 18px #2aa8ff88}
+[aria-pressed=true] .jack{background:linear-gradient(#2bc4ff,#0a62c9)}
+[aria-pressed=true] .jack::after{opacity:1}
+button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+svg{display:block;width:100%;height:9rem;margin:-2px 0}
+path{fill:none;stroke-width:7;stroke-linecap:round;opacity:.45}
+path.on{opacity:1;stroke-width:9;filter:drop-shadow(0 0 8px currentColor)}
+path.pulse{stroke:#fff;stroke-width:3;stroke-dasharray:8 40;animation:flow 1s linear infinite;opacity:.9}
+@keyframes flow{to{stroke-dashoffset:-48}}
+section{border-radius:18px;padding:1.75rem;background:#0d1a30cc;border:1px solid #2f6db055;box-shadow:inset 0 2px 0 #4fd1ff,0 20px 50px #0007;min-height:15rem}
+h2{margin:0 0 .75rem}h3{margin:1rem 0 0;font-size:1rem}
+section p,section ul{margin:.25rem 0;color:#b7cde9}
+a{color:#6fd3ff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Nishan S M</h1>
+<p class="lead">Computer Science graduate building VLAN-based networks with inter-VLAN routing and DHCP in Cisco Packet Tracer, with hands-on Linux and Python.</p>
+<p class="lead"><small>Plug into a port to learn more.</small></p>
+<div class="switch">
+<div class="bar"><span>NISHAN-SW01</span><span>LINK<b></b><b></b><b></b></span></div>
+<nav aria-label="Sections"></nav>
+</div>
+<svg aria-hidden="true"></svg>
+<section aria-live="polite"></section>
+</main>
+<script>
+const g = 'https://github.com/nishansm';
+const link = (u, t) => '<a href="' + u + '" target="_blank" rel="noopener">' + t + '</a>';
+const data = {
+About: "<p>Looking forward to meeting new people and getting new experiences for improving myself and people around me.</p>",
+Experience: "<h3>Network Engineering, Self-Directed Learning</h3><p>December 2026 – Present</p><p>Built an enterprise office network in Cisco Packet Tracer with VLANs, router-on-a-stick and DHCP.</p><h3>Senior Sales Executive L1, Investment Advisory, NoBroker Technologies</h3><p>July 2026 – November 2026</p><p>Handled client enquiries, tracked the pipeline in CRM and followed up on issues in an SLA-driven environment.</p><h3>Trainee Process Associate, rProcess</h3><p>January 2024 – June 2025</p><p>Annotated and verified ADAS data, including 2D/3D bounding boxes and LiDAR point clouds, with quality checks before client delivery.</p>",
+Education: "<h3>B.Tech, Computer Science</h3><p>Dayananda Sagar University, Bengaluru, 2020–2024</p><h3>Networking Skillset</h3><p>Switching, VLANs, inter-VLAN routing, static and dynamic routing, TCP/IP, IPv4 subnetting, IPv6, DHCP, DNS, NAT</p><h3>Tools and Systems</h3><p>Cisco Packet Tracer, Cisco IOS CLI, Wireshark, Linux, Python, SQL, AWS (EC2, S3)</p>",
+Achievements: "<h3>Networking Basics</h3><p>Cisco Networking Academy</p><h3>Cisco Packet Tracer</h3><p>Cisco Networking Academy</p><h3>Linux Fundamentals &amp; Command Line</h3><p>Linux Journey</p><h3>AWS Cloud Quest</h3><p>AWS Skill Builder (In Progress)</p>",
+Projects: "<h3>" + link(g + '/office-network-vlan', 'Office network with inter-VLAN routing') + "</h3><p>Cisco Packet Tracer 9.0 · VLAN, 802.1Q, DHCP</p><p>Connected Sales and Engineering VLANs with one switch, one router and four PCs using router-on-a-stick.</p><h3>" + link(g + '/linux-health-check', 'Linux health check') + "</h3><p>Python, Ubuntu</p><p>A script that reports host name, disk use, memory use and whether an internet address answers a ping.</p>",
+Contact: "<p>[github] <a href=\"https://github.com/nishansm\" target=\"_blank\" rel=\"noopener\">nishansm</a><br>[linkedin] <a href=\"https://www.linkedin.com/in/nishan-s-m\" target=\"_blank\" rel=\"noopener\">nishan-s-m</a><br>[mail] <a href=\"mailto:nishansm4@gmail.com\">nishansm4@gmail.com</a><br>[resume] <a href=\"main.pdf\" target=\"_blank\" rel=\"noopener\">main.pdf</a></p>"
+};
+const colors = ['#2f8cff','#35d6ff','#ffd23f','#2ee6a6','#4f7dff','#8fdcff'];
+const nav = document.querySelector('nav'), box = document.querySelector('section'), svg = document.querySelector('svg');
+let current = 'About';
+function draw(){
+  const s = svg.getBoundingClientRect(), mid = s.width / 2;
+  let html = '', top = '';
+  [...nav.children].forEach((b, i) => {
+    const r = b.getBoundingClientRect();
+    const x = r.left - s.left + r.width / 2, end = mid + (i - 2.5) * 16;
+    const d = 'M' + x + ' 0C' + x + ' 100 ' + end + ' 40 ' + end + ' ' + s.height;
+    const on = b.dataset.n === current;
+    const p = '<path d="' + d + '" stroke="' + colors[i] + '" style="color:' + colors[i] + '"' + (on ? ' class="on"' : '') + '/>';
+    if (on) top = p + '<path class="pulse" d="' + d + '"/>'; else html += p;
+  });
+  svg.innerHTML = html + top;
+}
+function show(name){
+  current = name;
+  for (const b of nav.children) b.setAttribute('aria-pressed', b.dataset.n === name);
+  box.innerHTML = '<h2>' + name + '</h2>' + data[name];
+  draw();
+}
+for (const name in data) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.dataset.n = name;
+  b.innerHTML = '<span class="jack"></span>' + name;
+  b.onclick = () => show(name);
+  nav.append(b);
+}
+show(current);
+addEventListener('resize', draw);
+</script>
+</body>
+</html>
